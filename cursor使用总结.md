@@ -23,6 +23,8 @@
   - Hexo 静态博客生成器
   - Butterfly 主题配置
   - 已有基础文章和配置
+<img width="1912" height="924" alt="image" src="https://github.com/user-attachments/assets/69a5e487-1dcb-4afd-9633-2a25215be0c8" />
+
 
 #### 1.2 创建第一篇博客
 - **任务**：创建 Docker 相关博客（300字）
