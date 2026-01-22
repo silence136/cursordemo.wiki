@@ -33,6 +33,8 @@
   - 生成符合 Hexo 规范的文章
   - 自动添加标签和分类
 - **结果**：成功创建 `docker-introduction.md`
+<img width="1614" height="670" alt="image" src="https://github.com/user-attachments/assets/41af6f32-4225-4cb8-90d8-ca5788ee0c9a" />
+
 
 **经验总结**：
 - Cursor 能够快速理解项目上下文
@@ -49,6 +51,7 @@
 - 为文章添加评论功能
 - 实现点赞功能
 - 使用 localStorage 存储点赞数据
+<img width="1199" height="595" alt="image" src="https://github.com/user-attachments/assets/c5a336a8-6e2b-4442-bfcb-b8f449d3abae" />
 
 #### 开发过程
 
@@ -109,6 +112,7 @@ ERROR 'butterfly.yml' is deprecated. Please use '_config.butterfly.yml'
 ## 🎯 第三阶段：界面优化
 
 ### 3.1 导航菜单优化
+<img width="1909" height="360" alt="image" src="https://github.com/user-attachments/assets/cca8d916-a886-4f37-9cb7-0a9b4a34b1b7" />
 
 #### 需求
 - 添加分类导航
@@ -125,6 +129,7 @@ menu:
 ```
 
 **步骤 2：多级菜单**
+
 ```yaml
 分类:
   技术分享: /categories/技术分享/ || fas fa-code
@@ -148,6 +153,7 @@ JavaScript:
 - ✅ 创建多级菜单结构
 
 ### 3.2 标题和装饰优化
+<img width="1891" height="943" alt="image" src="https://github.com/user-attachments/assets/f9b2e523-8581-42f0-9c57-3737bdd9d7c9" />
 
 #### 需求
 - 修改站点标题为"奔跑的小蘑菇的博客"
@@ -179,6 +185,7 @@ JavaScript:
 - ✅ 处理响应式设计
 
 ### 3.3 背景图片配置
+<img width="1846" height="874" alt="image" src="https://github.com/user-attachments/assets/b6696468-17b5-4bc5-8015-3bd4f204826d" />
 
 #### 需求
 - 替换蓝色背景为宇宙星空图片
@@ -205,6 +212,7 @@ cover:
 ---
 
 ## 🎨 第四阶段：样式优化
+<img width="1134" height="389" alt="image" src="https://github.com/user-attachments/assets/9ac02ca6-d41a-40f7-90b8-d50741cf5635" />
 
 ### 4.1 参考 Dribbble 设计
 
@@ -232,6 +240,7 @@ cover:
 - ✅ 优化代码结构
 
 ### 4.2 参考菜鸟教程布局
+<img width="713" height="1058" alt="image" src="https://github.com/user-attachments/assets/045167d7-90b4-493d-95a1-e5b8c6fe06fb" />
 
 #### 需求
 - 参考菜鸟教程的分类布局
@@ -257,6 +266,7 @@ cover:
 ---
 
 ## 📝 第五阶段：内容创作
+<img width="1623" height="984" alt="image" src="https://github.com/user-attachments/assets/833f940a-8a12-4805-a546-76d5760bbdc6" />
 
 ### 5.1 批量创建文章
 
@@ -628,43 +638,6 @@ Error: Network Error
 
 ---
 
-## 🚀 未来优化方向
-
-### 短期计划
-
-1. **功能完善**
-   - 配置真实的评论系统
-   - 添加搜索功能
-   - 优化 SEO
-
-2. **内容扩展**
-   - 继续添加技术文章
-   - 完善分类体系
-   - 添加项目展示
-
-3. **性能优化**
-   - 优化图片加载
-   - 减少 CSS/JS 体积
-   - 提升页面加载速度
-
-### 长期计划
-
-1. **功能增强**
-   - 添加 RSS 订阅
-   - 实现暗色模式
-   - 添加多语言支持
-
-2. **内容建设**
-   - 定期更新文章
-   - 建立知识体系
-   - 分享实践经验
-
-3. **社区建设**
-   - 与读者互动
-   - 收集反馈
-   - 持续改进
-
----
 
 ## 📚 相关资源
 
